@@ -169,7 +169,7 @@ if [[ "${spotify_version}" != "${spotify_version_in_backup}" ]] ; then
 fi
 if [[ ! -d "${backup_dir}" ]] ; then
 	mkdir -p "${backup_dir}"
-	cp -prf "${spotify_apps_path}"/*.spa "${backup_dir}/"
+	cp -pRf "${spotify_apps_path}"/*.spa "${backup_dir}/"
 	echo "${spotify_version}" > "${backup_file}"
 fi
 
